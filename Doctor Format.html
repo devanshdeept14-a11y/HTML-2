@@ -1,17 +1,98 @@
 <!DOCTYPE html>
-<html>
-    <head> 
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title> Doctor Appointment Fill Out Pa</title>
-    </head>
+<html lang="en">
 
-    <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Appointment Fill Out Page</title>
+</head>
 
-        <h1> Doctors Appoinment Fill Out Form</h1>
+<body>
+    <h1>Doctor's Appointment Fill Out Form</h1>
 
-        <form>
-            
-        </form>
-    </body>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Patient Details</legend>
+
+            <div>
+                <label for="full-name">Full Name:</label><br>
+                <input type="text" id="full-name" name="full_name" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required>
+            </div>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Appointment Details</legend>
+
+            <div>
+                <label for="department">Department:</label><br>
+                <select id="department" name="department" required>
+                    <option value="">-- Select a department --</option>
+                    <option value="general">General Medicine</option>
+                    <option value="cardiology">Cardiology</option>
+                    <option value="dermatology">Dermatology</option>
+                    <option value="orthopedics">Orthopedics</option>
+                    <option value="pediatrics">Pediatrics</option>
+                </select>
+            </div>
+            <br>
+
+            <div>
+                <label for="appointment-date">Preferred Date:</label><br>
+                <input type="date" id="appointment-date" name="appointment_date" required>
+            </div>
+            <br>
+
+            <div>
+                <label for="appointment-time">Preferred Time:</label><br>
+                <input type="time" id="appointment-time" name="appointment_time" required>
+            </div>
+            <br>
+
+            <div>
+                <span>Visit Type:</span><br>
+                <input type="radio" id="first-visit" name="visit_type" value="first" required>
+                <label for="first-visit">First Visit</label>
+
+                <input type="radio" id="follow-up" name="visit_type" value="follow_up">
+                <label for="follow-up">Follow-up</label>
+            </div>
+            <br>
+
+            <div>
+                <label for="reason">Reason for Visit / Symptoms:</label><br>
+                <textarea id="reason" name="reason" rows="4" cols="40" required></textarea>
+            </div>
+        </fieldset>
+        <br>
+
+        <div>
+            <input type="checkbox" id="consent" name="consent" required>
+            <label for="consent">I confirm the details above are accurate.</label>
+        </div>
+        <br>
+
+        <button type="submit">Book Appointment</button>
+        <button type="reset">Clear Form</button>
+    </form>
+</body>
+
 </html>
